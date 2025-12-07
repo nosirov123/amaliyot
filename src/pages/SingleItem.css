@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* IMG CARD */
+.img_card {
+    cursor: pointer;
+    width: 459px;
+    height: 458px;
+    background-color: #EDF2F4;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img_card img {
+    width: 350px;
+    height: 350px;
+    object-fit: contain;
+}
+
+/* TEXT CARD */
+.text_card h3 {
+    font-size: 24px;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.text_card .text3 {
+    font-size: 16px;
+    color: #000000;
+    margin-top: 20px;
+    max-width: 600px;
+    line-height: 1.5;
+}
+
+.text_card .text4 {
+    font-size: 16px;
+    color: #000000;
+    margin-top: 12px;
+}
+
+/* MAIN CONTENT */
+.content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.sardor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    /* 150px o‘rniga */
+}
+
+/* HERO TEXT */
+.hero .text11 {
+    padding: 60px 20px;
+}
+
+.text12 {
+    margin: 0;
+    margin-left: 15px;
+}
+
+/* GRID SECTION */
+.grid {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    cursor: pointer;
+    width: 299px;
+    height: 296px;
+    background: #EDF2F4;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.2s;
+    margin-top: 30px;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* HERO 2 */
+.hero2 {
+    padding: 40px 20px;
+    /* 80px emas, bir xil qildik */
+}
+
+.hero2 .text40 {
+    margin-left: 85px;
+    font-size: 32px;
+}

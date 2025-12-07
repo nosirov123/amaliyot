@@ -1,0 +1,199 @@
+header {
+  padding: 50px 80px;
+}
+
+header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Logo {
+  width: 200px;
+  height: 64px;
+}
+
+.a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+}
+
+nav {
+  display: flex;
+  gap: 48px;
+}
+
+.a:hover {
+    color: #FF0000;
+    transition: 0.3s;
+}
+
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+}
+
+.input1 {
+  width: 195px;
+  height: 32px;
+  border-radius: 10px;
+  border: none;
+  background-color: #EDF2F4;
+  padding: 10px;
+  outline: none;
+}
+
+.products {
+  padding: 40px 60px;
+}
+
+.products h1 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.products .grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.card {
+  width: 299px;
+  height: 296px;
+  background: #EDF2F4;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.2s;
+}
+
+.card img {
+  width: 211px;
+  height: 211px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.text {
+  font-size: 32px;
+}
+
+.text2 {
+  margin-top: 70px;
+  width: 299px;
+  height: 29px;
+  font-size: 18px;
+  display: flex;
+}
+
+/* Footer Styles */
+.footer {
+  background-color: #f8f9fa;
+  padding: 60px 80px 50px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  max-width: 280px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.logo-img {
+  width: 201px;
+  height: 100px;
+  background-color: transparent;
+}
+
+.logo-svg {
+  width: 50px;
+  height: 50px;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: bold;
+  color: #E63946;
+  letter-spacing: 0.5px;
+}
+
+.footer-desc {
+  font-size: 13.5px;
+  color: #666;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.footer-section h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 18px;
+}
+
+.footer-section p,
+.footer-section a {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+  text-decoration: none;
+  display: block;
+}
+
+.footer-section a:hover {
+  color: #E63946;
+}
+
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 180px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: #333;
+  transition: transform 0.2s ease;
+}
+
+.social-link:hover {
+  transform: translateX(6px);
+}
+
+.social-icon {
+  width: 42px;
+  height: 42px;
+  color: #000;
+}
+
+.social-link span {
+  font-size: 14.5px;
+  font-weight: 500;
+  color: #333;
+}
