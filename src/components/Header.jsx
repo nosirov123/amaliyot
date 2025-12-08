@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import image from '../assets/image.png';
 import './Header.css';
 
-function Header() {
+function Header({ searchQuery, setSearchQuery }) {
   return (
     <header>
       <div className='container'>
@@ -16,7 +16,14 @@ function Header() {
           <nav>
             <Link to="/about" className="a">About Us</Link>
           </nav>
-          <input type="text" placeholder='Search Product' className="input1" />
+          <input
+            id="search"
+            type="text"
+            placeholder='Search Product'
+            className="input1"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+          />
         </div>
       </div>
     </header>
