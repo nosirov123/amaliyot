@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useNavigate, useLocation, useParams } from 'react-router-dom';
 import './SingleItem.css';
 
@@ -40,14 +40,24 @@ const SingleItem = () => {
     const navigate = useNavigate();
     const location = useLocation();
     const { id } = useParams();
-
+    const [quantity, setQuantity] = useState(1);
     const currentProduct = location.state || allProducts.find(p => p.id === Number(id));
+    const unitPrice = parseInt(currentProduct.price.replace(/\D/g, ''));
+    const [totalPrice, setTotalPrice] = useState(unitPrice);
 
     if (!currentProduct) {
         return <div style={{ textAlign: 'center', padding: '100px', fontSize: '28px', color: 'red' }}>
             Mahsulot topilmadi!
         </div>;
     }
+
+    React.useEffect(() => {
+        setTotalPrice(quantity * unitPrice);
+    }, [quantity, unitPrice]);
+
+    const handleQuantityChange = (change) => {
+        setQuantity(q => Math.max(1, q + change));
+    };
 
     const similarProducts = allProducts
         .filter(p => p.id !== currentProduct.id)
@@ -61,7 +71,6 @@ const SingleItem = () => {
         <div>
 
 
-            {/* CONTENT */}
             <main>
                 <section className='hero'>
                     <div className='container'>
@@ -83,6 +92,13 @@ const SingleItem = () => {
                                     <p className='text4'>
                                         Contact us: <strong>072 706 6455</strong> | <strong>071 789 9466</strong>
                                     </p>
+                                    <div className="quantity-controls">
+                                        <button className="qty-btn" onClick={() => handleQuantityChange(-1)}>-</button>
+                                        <span className="qty-value">{quantity}</span>
+                                        <button className="qty-btn" onClick={() => handleQuantityChange(1)}>+</button>
+                                    </div>
+                                    <p className="total-price">Total Cost: LKR {totalPrice}</p>
+                                    <button className="buy-btn-single" onClick={() => alert(`Sotib olindi! Jami narx: LKR ${totalPrice}`)}>Purchase</button>
                                 </div>
                             </div>
                         </div>
@@ -92,7 +108,7 @@ const SingleItem = () => {
                 <section className='hero2'>
                     <div className='container'>
                         <h2 className='text40'>Similar Products</h2>
-                        <div className='grid'>
+                        <div className='grid2'>
                             {similarProducts.map((product) => (
                                 <div
                                     key={product.id}

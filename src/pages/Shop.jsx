@@ -39,13 +39,12 @@ const products = [
 
 const Shop = () => {
   const navigate = useNavigate();
-  const { searchQuery } = useOutletContext(); // App.jsxdan searchQuery olinadi
+  const { searchQuery } = useOutletContext();
 
   const goToProduct = (product) => {
     navigate(`/product/${product.id}`, { state: product });
   };
 
-  // 🔹 Search bilan filter
   const filteredProducts = products.filter((product) =>
     product.name.toLowerCase().includes(searchQuery.toLowerCase())
   );
@@ -58,15 +57,14 @@ const Shop = () => {
 
           <div className="grid">
             {filteredProducts.map((product) => (
-              <div
-                key={product.id}
-                className="card"
+              <div key={product.id} className="card"
                 onClick={() => goToProduct(product)}
                 style={{ cursor: "pointer" }}
               >
                 <img src={product.img} alt={product.name} />
                 <p>{product.name}</p>
                 <span>{product.price}</span>
+                <button className="buy-btn">Purchase</button>
               </div>
             ))}
           </div>

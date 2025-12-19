@@ -9,18 +9,24 @@
 
 .products .grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, 2fr);
   gap: 25px;
+  
 }
 
-.card {
+.grid .card {
   width: 299px;
-  height: 296px;
+  height: 350px;
   background: #EDF2F4;
   border-radius: 10px;
   padding: 20px;
   text-align: center;
   transition: 0.2s;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
 }
 
 .card img {
@@ -29,8 +35,8 @@
 }
 
 .card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  transform: translateY(-5px);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
 }
 
 
@@ -44,4 +50,28 @@
   height: 29px;
   font-size: 18px;
   display: flex;
+}
+
+.buy-btn {
+  margin-top: auto;
+  padding: 12px 0;
+  width: 80%;
+  background-color: #EF233C;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+  box-shadow: 0 2px 8px rgba(239, 35, 60, 0.08);
+  letter-spacing: 0.5px;
+  position: absolute;
+  left: 10%;
+  bottom: 20px;
+}
+
+.buy-btn:hover {
+  background-color: #D90429;
+  transform: translateY(-2px) scale(1.03);
 }
